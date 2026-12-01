@@ -5,7 +5,7 @@ from itertools import islice
 # 입력이 엄청 많아서 read로 대체합니다.
 read = sys.stdin.buffer.read
 
-token_iter = map(int, sys.stdin.buffer.read().split())
+token_iter = map(int, read().split())
 N:int = next(token_iter)
 M:int = next(token_iter)
 
