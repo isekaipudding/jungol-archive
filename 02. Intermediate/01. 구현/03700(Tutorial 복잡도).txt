@@ -1,0 +1,5 @@
+링크 : https://jungol.co.kr/problem/3700
+
+1번 문제 답: O(N^2)
+2번 문제 답: O(N)
+3번 문제 답: O(log N)
